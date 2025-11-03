@@ -1,0 +1,1 @@
+# Where-is-Waldo-Level-1-solutionruifg
